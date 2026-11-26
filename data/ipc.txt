@@ -1,0 +1,3 @@
+Threads of one process share memory.
+Processes communicate with a pipe or a socket.
+The kernel manages every file.
