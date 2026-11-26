@@ -10,6 +10,7 @@ import os
 import zlib
 from contextlib import contextmanager
 from itertools import groupby
+from json.encoder import encode_basestring
 from operator import itemgetter
 
 MERGE_FAN_IN = 64  # maximum number of files merged (open) at the same time
@@ -17,6 +18,8 @@ MERGE_FAN_IN = 64  # maximum number of files merged (open) at the same time
 
 def encode_key(key):
     """Canonical text form of a key: equal keys give equal strings."""
+    if type(key) is str:  # fast path for the most common type, same result
+        return encode_basestring(key)
     return json.dumps(key, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
 

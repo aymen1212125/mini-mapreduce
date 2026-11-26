@@ -1,3 +1,4 @@
+import json
 import os
 import tempfile
 import unittest
@@ -40,6 +41,10 @@ class StorageTest(TempDirTest):
     def test_partition_is_stable(self):
         # Known CRC32 value: it must be the same in every interpreter.
         self.assertEqual(storage.partition_of("123456789", 2**32), 0xCBF43926)
+
+    def test_string_fast_path_matches_json(self):
+        for key in ["", "abc", 'quote " and \\', "a\nb\x00", "éàü ✓ 😀", "\u2028"]:
+            self.assertEqual(storage.encode_key(key), json.dumps(key, ensure_ascii=False))
 
     def test_records_keep_special_characters(self):
         path = os.path.join(self.dir, "r")
