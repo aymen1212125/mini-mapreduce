@@ -1,13 +1,33 @@
 """Main loop of a worker process."""
 
 import multiprocessing
+import os
 import signal
+import threading
 import traceback
 
 from . import faults as fault_module
 from .tasks import run_map_task, run_reduce_task
 
 STOP = None  # message that asks a worker to exit
+
+
+def _exit_when_master_dies():
+    """Never stay behind as an orphan process.
+
+    With "fork", sibling workers inherit copies of pipe descriptors, so we
+    cannot rely on end-of-file to learn that the master died. A thread waits
+    for the parent instead. It works even while a task is running or stuck.
+    """
+    parent = multiprocessing.parent_process()
+    if parent is None:
+        return
+
+    def watch():
+        parent.join()
+        os._exit(1)
+
+    threading.Thread(target=watch, daemon=True).start()
 
 
 def worker_main(conn, job, faults):
@@ -21,14 +41,9 @@ def worker_main(conn, job, faults):
     # then it stops the workers itself.
     signal.signal(signal.SIGINT, signal.SIG_IGN)
     signal.signal(signal.SIGTERM, signal.SIG_DFL)
-    parent = multiprocessing.parent_process()
+    _exit_when_master_dies()
     try:
         while True:
-            # With "fork", sibling workers inherit copies of pipe descriptors,
-            # so we cannot rely on end-of-file to learn that the master died.
-            while not conn.poll(0.2):
-                if parent is not None and not parent.is_alive():
-                    return  # do not stay behind as an orphan process
             message = conn.recv()
             if message is STOP:
                 return
