@@ -98,7 +98,7 @@ A local MapReduce is therefore mainly useful here as a study of OS mechanisms.
 Parallelism can pay off when the computation per line is expensive compared with
 the cost of moving data, but this benchmark did not measure that case.
 
-## 7. Difficulties
+## 7. Technical points that needed care
 - **Inherited descriptors:** with `fork`, end of file is not a reliable way to
   detect a dead master. Solution: a thread waits for the parent process.
 - **Stuck workers:** a first version checked the master only between tasks, so a

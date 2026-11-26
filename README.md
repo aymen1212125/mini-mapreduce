@@ -20,7 +20,7 @@ and external sorting.
 
 ## Requirements
 
-Python 3.9 or newer on Linux or WSL (developed and tested with Python 3.13).
+Python 3 on Linux or WSL (tests run here with Python 3.12 and 3.13).
 Nothing to install.
 
 ## Quick start
