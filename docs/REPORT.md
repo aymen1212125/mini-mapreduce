@@ -1,9 +1,7 @@
 # Report: Mini-framework MapReduce local
 
-**Course:** Advanced Operating Systems
-**School:** USTO Oran, 4th year engineering, computer security
+**Course:** AOS
 **Students:** MEKHATRI Amine, BENMESSAOUD Mohamed Aymen
-**Date:** November 2026
 **Source code:** https://github.com/aymen1212125/mini-mapreduce
 
 ## Abstract
