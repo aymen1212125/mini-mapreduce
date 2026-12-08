@@ -1,19 +1,19 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T15:10:20+00:00",
+ "generated_at": "2026-12-08T16:39:17+00:00",
  "mode": "full",
  "environment": {
-  "cpu_model": "Intel(R) Xeon(R) Processor @ 2.30GHz",
-  "cpus": 2,
-  "python": "3.13.18",
-  "system": "Linux 6.18.44-fc-v1362",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-1335U",
+  "cpus": 12,
+  "python": "3.12.3",
+  "system": "Linux 6.18.58.1-microsoft-standard-WSL2",
   "start_method": "fork",
-  "wsl": false
+  "wsl": true
  },
  "tests": {
   "ok": true,
   "total": 25,
-  "seconds": 3.16,
+  "seconds": 5.992,
   "groups": {
    "SplitterTest": [
     {
@@ -220,7 +220,7 @@
   "normal": {
    "fault": null,
    "correct": true,
-   "seconds": 0.2341572920000008,
+   "seconds": 0.31415517399977944,
    "counters": {
     "map_input_lines": 44047,
     "map_output_records": 439803,
@@ -235,170 +235,170 @@
     "workers_restarted": 0
    },
    "pids": [
-    320,
-    318,
-    319
+    1481,
+    1479,
+    1480
    ],
    "history": [
     {
      "phase": "map",
      "task": 2,
      "attempt": 1,
-     "pid": 320,
+     "pid": 1481,
      "status": "done",
-     "start": 0.0025,
-     "seconds": 0.0421
+     "start": 0.0032,
+     "seconds": 0.07
     },
     {
      "phase": "map",
      "task": 0,
      "attempt": 1,
-     "pid": 318,
+     "pid": 1479,
      "status": "done",
-     "start": 0.0022,
-     "seconds": 0.0754
-    },
-    {
-     "phase": "map",
-     "task": 3,
-     "attempt": 1,
-     "pid": 320,
-     "status": "done",
-     "start": 0.0447,
-     "seconds": 0.0334
+     "start": 0.0028,
+     "seconds": 0.084
     },
     {
      "phase": "map",
      "task": 1,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1480,
      "status": "done",
-     "start": 0.0025,
-     "seconds": 0.0786
+     "start": 0.0032,
+     "seconds": 0.0873
     },
     {
      "phase": "map",
-     "task": 5,
+     "task": 3,
      "attempt": 1,
-     "pid": 320,
+     "pid": 1481,
      "status": "done",
-     "start": 0.0781,
-     "seconds": 0.0454
+     "start": 0.0733,
+     "seconds": 0.0683
     },
     {
      "phase": "map",
      "task": 4,
      "attempt": 1,
-     "pid": 318,
+     "pid": 1479,
      "status": "done",
-     "start": 0.0777,
-     "seconds": 0.0608
+     "start": 0.0869,
+     "seconds": 0.0631
     },
     {
      "phase": "map",
-     "task": 6,
+     "task": 5,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1480,
      "status": "done",
-     "start": 0.0811,
-     "seconds": 0.0638
+     "start": 0.0906,
+     "seconds": 0.0756
     },
     {
      "phase": "map",
      "task": 7,
      "attempt": 1,
-     "pid": 320,
+     "pid": 1479,
      "status": "done",
-     "start": 0.1235,
-     "seconds": 0.041
+     "start": 0.15,
+     "seconds": 0.0681
     },
     {
      "phase": "map",
-     "task": 9,
+     "task": 6,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1481,
      "status": "done",
-     "start": 0.145,
-     "seconds": 0.0525
+     "start": 0.1416,
+     "seconds": 0.0853
     },
     {
      "phase": "map",
      "task": 8,
      "attempt": 1,
-     "pid": 318,
+     "pid": 1480,
      "status": "done",
-     "start": 0.1385,
-     "seconds": 0.0593
+     "start": 0.1662,
+     "seconds": 0.0768
     },
     {
      "phase": "map",
-     "task": 12,
+     "task": 9,
      "attempt": 1,
-     "pid": 318,
+     "pid": 1479,
      "status": "done",
-     "start": 0.1978,
-     "seconds": 0.0021
-    },
-    {
-     "phase": "map",
-     "task": 10,
-     "attempt": 1,
-     "pid": 320,
-     "status": "done",
-     "start": 0.1645,
-     "seconds": 0.0571
+     "start": 0.2181,
+     "seconds": 0.0793
     },
     {
      "phase": "map",
      "task": 11,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1480,
      "status": "done",
-     "start": 0.1975,
-     "seconds": 0.0343
+     "start": 0.2431,
+     "seconds": 0.0615
+    },
+    {
+     "phase": "map",
+     "task": 10,
+     "attempt": 1,
+     "pid": 1481,
+     "status": "done",
+     "start": 0.2269,
+     "seconds": 0.0803
+    },
+    {
+     "phase": "map",
+     "task": 12,
+     "attempt": 1,
+     "pid": 1479,
+     "status": "done",
+     "start": 0.2974,
+     "seconds": 0.0108
     },
     {
      "phase": "reduce",
      "task": 1,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1480,
      "status": "done",
-     "start": 0.2319,
-     "seconds": 0.0009
+     "start": 0.3083,
+     "seconds": 0.0027
     },
     {
      "phase": "reduce",
      "task": 0,
      "attempt": 1,
-     "pid": 318,
+     "pid": 1479,
      "status": "done",
-     "start": 0.2318,
-     "seconds": 0.0016
+     "start": 0.3083,
+     "seconds": 0.0044
     },
     {
      "phase": "reduce",
      "task": 2,
      "attempt": 1,
-     "pid": 320,
+     "pid": 1481,
      "status": "done",
-     "start": 0.2319,
-     "seconds": 0.0016
+     "start": 0.3084,
+     "seconds": 0.0045
     },
     {
      "phase": "reduce",
      "task": 3,
      "attempt": 1,
-     "pid": 319,
+     "pid": 1480,
      "status": "done",
-     "start": 0.2329,
-     "seconds": 0.0009
+     "start": 0.3111,
+     "seconds": 0.0025
     }
    ]
   },
   "crash": {
    "fault": "crash in map task 3",
    "correct": true,
-   "seconds": 0.2260743759999997,
+   "seconds": 0.3575248189999911,
    "counters": {
     "map_input_lines": 44047,
     "map_output_records": 439803,
@@ -413,180 +413,180 @@
     "reduce_tasks": 4
    },
    "pids": [
-    324,
-    326,
-    325,
-    330
+    1488,
+    1486,
+    1485,
+    1491
    ],
    "history": [
     {
      "phase": "map",
-     "task": 0,
-     "attempt": 1,
-     "pid": 324,
-     "status": "done",
-     "start": 0.0015,
-     "seconds": 0.0342
-    },
-    {
-     "phase": "map",
-     "task": 3,
-     "attempt": 1,
-     "pid": 324,
-     "status": "crashed",
-     "start": 0.0358,
-     "seconds": 0.0338
-    },
-    {
-     "phase": "map",
      "task": 2,
      "attempt": 1,
-     "pid": 326,
+     "pid": 1488,
      "status": "done",
-     "start": 0.0017,
-     "seconds": 0.0687
+     "start": 0.0035,
+     "seconds": 0.0754
     },
     {
      "phase": "map",
      "task": 1,
      "attempt": 1,
-     "pid": 325,
+     "pid": 1486,
      "status": "done",
-     "start": 0.0017,
-     "seconds": 0.0738
+     "start": 0.0034,
+     "seconds": 0.0766
+    },
+    {
+     "phase": "map",
+     "task": 0,
+     "attempt": 1,
+     "pid": 1485,
+     "status": "done",
+     "start": 0.0029,
+     "seconds": 0.0813
     },
     {
      "phase": "map",
      "task": 3,
-     "attempt": 2,
-     "pid": 330,
-     "status": "done",
-     "start": 0.0705,
-     "seconds": 0.0343
-    },
-    {
-     "phase": "map",
-     "task": 6,
      "attempt": 1,
-     "pid": 330,
-     "status": "done",
-     "start": 0.1049,
-     "seconds": 0.0313
+     "pid": 1488,
+     "status": "crashed",
+     "start": 0.0789,
+     "seconds": 0.0706
     },
     {
      "phase": "map",
      "task": 5,
      "attempt": 1,
-     "pid": 325,
+     "pid": 1485,
      "status": "done",
-     "start": 0.0755,
-     "seconds": 0.0608
+     "start": 0.0844,
+     "seconds": 0.0669
     },
     {
      "phase": "map",
      "task": 4,
      "attempt": 1,
-     "pid": 326,
+     "pid": 1486,
      "status": "done",
-     "start": 0.0707,
-     "seconds": 0.0728
+     "start": 0.0801,
+     "seconds": 0.088
+    },
+    {
+     "phase": "map",
+     "task": 3,
+     "attempt": 2,
+     "pid": 1491,
+     "status": "done",
+     "start": 0.1504,
+     "seconds": 0.0625
+    },
+    {
+     "phase": "map",
+     "task": 6,
+     "attempt": 1,
+     "pid": 1485,
+     "status": "done",
+     "start": 0.1514,
+     "seconds": 0.0703
     },
     {
      "phase": "map",
      "task": 7,
      "attempt": 1,
-     "pid": 330,
+     "pid": 1486,
      "status": "done",
-     "start": 0.1363,
-     "seconds": 0.0292
-    },
-    {
-     "phase": "map",
-     "task": 10,
-     "attempt": 1,
-     "pid": 330,
-     "status": "done",
-     "start": 0.1656,
-     "seconds": 0.0293
+     "start": 0.1681,
+     "seconds": 0.0744
     },
     {
      "phase": "map",
      "task": 8,
      "attempt": 1,
-     "pid": 325,
+     "pid": 1491,
      "status": "done",
-     "start": 0.1364,
-     "seconds": 0.0653
+     "start": 0.2129,
+     "seconds": 0.0769
     },
     {
      "phase": "map",
      "task": 9,
      "attempt": 1,
-     "pid": 326,
+     "pid": 1485,
      "status": "done",
-     "start": 0.1435,
-     "seconds": 0.0587
+     "start": 0.2217,
+     "seconds": 0.072
     },
     {
      "phase": "map",
      "task": 12,
      "attempt": 1,
-     "pid": 325,
+     "pid": 1485,
      "status": "done",
-     "start": 0.2017,
-     "seconds": 0.0011
+     "start": 0.2939,
+     "seconds": 0.0111
+    },
+    {
+     "phase": "map",
+     "task": 10,
+     "attempt": 1,
+     "pid": 1486,
+     "status": "done",
+     "start": 0.2426,
+     "seconds": 0.0725
     },
     {
      "phase": "map",
      "task": 11,
      "attempt": 1,
-     "pid": 330,
+     "pid": 1491,
      "status": "done",
-     "start": 0.1949,
-     "seconds": 0.0293
-    },
-    {
-     "phase": "reduce",
-     "task": 0,
-     "attempt": 1,
-     "pid": 330,
-     "status": "done",
-     "start": 0.2243,
-     "seconds": 0.0008
-    },
-    {
-     "phase": "reduce",
-     "task": 3,
-     "attempt": 1,
-     "pid": 330,
-     "status": "done",
-     "start": 0.2251,
-     "seconds": 0.0007
+     "start": 0.2898,
+     "seconds": 0.0617
     },
     {
      "phase": "reduce",
      "task": 1,
      "attempt": 1,
-     "pid": 325,
+     "pid": 1486,
      "status": "done",
-     "start": 0.2243,
-     "seconds": 0.0015
+     "start": 0.3517,
+     "seconds": 0.0029
+    },
+    {
+     "phase": "reduce",
+     "task": 0,
+     "attempt": 1,
+     "pid": 1485,
+     "status": "done",
+     "start": 0.3516,
+     "seconds": 0.0039
     },
     {
      "phase": "reduce",
      "task": 2,
      "attempt": 1,
-     "pid": 326,
+     "pid": 1491,
      "status": "done",
-     "start": 0.2243,
-     "seconds": 0.0015
+     "start": 0.3517,
+     "seconds": 0.0038
+    },
+    {
+     "phase": "reduce",
+     "task": 3,
+     "attempt": 1,
+     "pid": 1486,
+     "status": "done",
+     "start": 0.3545,
+     "seconds": 0.0025
     }
    ]
   },
   "hang": {
    "fault": "hang in map task 4",
    "correct": true,
-   "seconds": 0.9434023249999992,
+   "seconds": 1.0507094280001184,
    "counters": {
     "map_input_lines": 44047,
     "map_output_records": 439803,
@@ -601,360 +601,360 @@
     "reduce_tasks": 4
    },
    "pids": [
-    332,
-    333,
-    334,
-    338
+    1496,
+    1493,
+    1494,
+    1499
    ],
    "history": [
     {
      "phase": "map",
+     "task": 2,
+     "attempt": 1,
+     "pid": 1496,
+     "status": "done",
+     "start": 0.0038,
+     "seconds": 0.0772
+    },
+    {
+     "phase": "map",
      "task": 0,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1493,
      "status": "done",
-     "start": 0.0015,
-     "seconds": 0.0485
+     "start": 0.0033,
+     "seconds": 0.0872
     },
     {
      "phase": "map",
      "task": 1,
      "attempt": 1,
-     "pid": 333,
+     "pid": 1494,
      "status": "done",
-     "start": 0.0017,
-     "seconds": 0.0484
-    },
-    {
-     "phase": "map",
-     "task": 2,
-     "attempt": 1,
-     "pid": 334,
-     "status": "done",
-     "start": 0.0018,
-     "seconds": 0.0666
+     "start": 0.0037,
+     "seconds": 0.0962
     },
     {
      "phase": "map",
      "task": 3,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1496,
      "status": "done",
-     "start": 0.0501,
-     "seconds": 0.0533
+     "start": 0.081,
+     "seconds": 0.0611
     },
     {
      "phase": "map",
      "task": 5,
      "attempt": 1,
-     "pid": 334,
+     "pid": 1494,
      "status": "done",
-     "start": 0.0684,
-     "seconds": 0.0422
+     "start": 0.1,
+     "seconds": 0.07
     },
     {
      "phase": "map",
      "task": 6,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1496,
      "status": "done",
-     "start": 0.1035,
-     "seconds": 0.03
+     "start": 0.1421,
+     "seconds": 0.0699
     },
     {
      "phase": "map",
      "task": 7,
      "attempt": 1,
-     "pid": 334,
+     "pid": 1494,
      "status": "done",
-     "start": 0.1106,
-     "seconds": 0.0328
+     "start": 0.17,
+     "seconds": 0.0633
     },
     {
      "phase": "map",
      "task": 8,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1496,
      "status": "done",
-     "start": 0.1335,
-     "seconds": 0.0297
+     "start": 0.2121,
+     "seconds": 0.0638
     },
     {
      "phase": "map",
      "task": 9,
      "attempt": 1,
-     "pid": 334,
+     "pid": 1494,
      "status": "done",
-     "start": 0.1435,
-     "seconds": 0.0317
+     "start": 0.2334,
+     "seconds": 0.0583
     },
     {
      "phase": "map",
      "task": 10,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1496,
      "status": "done",
-     "start": 0.1632,
-     "seconds": 0.0298
+     "start": 0.2759,
+     "seconds": 0.0544
     },
     {
      "phase": "map",
      "task": 12,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1496,
      "status": "done",
-     "start": 0.1931,
-     "seconds": 0.001
+     "start": 0.3304,
+     "seconds": 0.0074
     },
     {
      "phase": "map",
      "task": 11,
      "attempt": 1,
-     "pid": 334,
+     "pid": 1494,
      "status": "done",
-     "start": 0.1752,
-     "seconds": 0.0294
+     "start": 0.2918,
+     "seconds": 0.0526
     },
     {
      "phase": "map",
      "task": 4,
      "attempt": 1,
-     "pid": 333,
+     "pid": 1493,
      "status": "timeout",
-     "start": 0.0502,
-     "seconds": 0.8563
+     "start": 0.0905,
+     "seconds": 0.8559
     },
     {
      "phase": "map",
      "task": 4,
      "attempt": 2,
-     "pid": 332,
+     "pid": 1499,
      "status": "done",
-     "start": 0.9079,
-     "seconds": 0.033
-    },
-    {
-     "phase": "reduce",
-     "task": 0,
-     "attempt": 1,
-     "pid": 332,
-     "status": "done",
-     "start": 0.941,
-     "seconds": 0.0011
+     "start": 0.949,
+     "seconds": 0.0915
     },
     {
      "phase": "reduce",
      "task": 1,
      "attempt": 1,
-     "pid": 338,
+     "pid": 1494,
      "status": "done",
-     "start": 0.9411,
-     "seconds": 0.0015
+     "start": 1.0408,
+     "seconds": 0.0044
     },
     {
      "phase": "reduce",
-     "task": 3,
+     "task": 0,
      "attempt": 1,
-     "pid": 332,
+     "pid": 1499,
      "status": "done",
-     "start": 0.9421,
-     "seconds": 0.001
+     "start": 1.0407,
+     "seconds": 0.0065
     },
     {
      "phase": "reduce",
      "task": 2,
      "attempt": 1,
-     "pid": 334,
+     "pid": 1496,
      "status": "done",
-     "start": 0.942,
-     "seconds": 0.0012
+     "start": 1.0409,
+     "seconds": 0.0065
+    },
+    {
+     "phase": "reduce",
+     "task": 3,
+     "attempt": 1,
+     "pid": 1494,
+     "status": "done",
+     "start": 1.0452,
+     "seconds": 0.0047
     }
    ]
   },
   "error": {
    "fault": "error in reduce task 0",
    "correct": true,
-   "seconds": 0.2172798260000004,
+   "seconds": 0.3294498489999569,
    "counters": {
     "map_input_lines": 44047,
     "map_output_records": 439803,
     "spills": 12,
     "shuffle_records": 324,
     "shuffle_bytes": 4907,
+    "task_retries": 1,
     "reduce_input_groups": 27,
     "reduce_output_records": 27,
-    "task_retries": 1,
     "map_tasks": 13,
     "reduce_tasks": 4,
     "workers_restarted": 0
    },
    "pids": [
-    340,
-    341,
-    342
+    1502,
+    1504,
+    1501
    ],
    "history": [
     {
      "phase": "map",
-     "task": 0,
-     "attempt": 1,
-     "pid": 340,
-     "status": "done",
-     "start": 0.0034,
-     "seconds": 0.0409
-    },
-    {
-     "phase": "map",
      "task": 1,
      "attempt": 1,
-     "pid": 341,
+     "pid": 1502,
      "status": "done",
-     "start": 0.0035,
-     "seconds": 0.0566
+     "start": 0.0042,
+     "seconds": 0.0776
     },
     {
      "phase": "map",
      "task": 2,
      "attempt": 1,
-     "pid": 342,
+     "pid": 1504,
      "status": "done",
-     "start": 0.0036,
-     "seconds": 0.0627
+     "start": 0.0043,
+     "seconds": 0.0919
     },
     {
      "phase": "map",
-     "task": 4,
+     "task": 0,
      "attempt": 1,
-     "pid": 341,
+     "pid": 1501,
      "status": "done",
-     "start": 0.0602,
-     "seconds": 0.0337
+     "start": 0.0038,
+     "seconds": 0.0936
     },
     {
      "phase": "map",
      "task": 3,
      "attempt": 1,
-     "pid": 340,
+     "pid": 1502,
      "status": "done",
-     "start": 0.0443,
-     "seconds": 0.0589
+     "start": 0.0819,
+     "seconds": 0.0812
     },
     {
      "phase": "map",
      "task": 5,
      "attempt": 1,
-     "pid": 342,
+     "pid": 1501,
      "status": "done",
-     "start": 0.0663,
-     "seconds": 0.0651
+     "start": 0.0975,
+     "seconds": 0.0736
+    },
+    {
+     "phase": "map",
+     "task": 4,
+     "attempt": 1,
+     "pid": 1504,
+     "status": "done",
+     "start": 0.0962,
+     "seconds": 0.0762
     },
     {
      "phase": "map",
      "task": 6,
      "attempt": 1,
-     "pid": 341,
+     "pid": 1502,
      "status": "done",
-     "start": 0.0939,
-     "seconds": 0.0475
-    },
-    {
-     "phase": "map",
-     "task": 7,
-     "attempt": 1,
-     "pid": 340,
-     "status": "done",
-     "start": 0.1033,
-     "seconds": 0.0546
-    },
-    {
-     "phase": "map",
-     "task": 9,
-     "attempt": 1,
-     "pid": 341,
-     "status": "done",
-     "start": 0.1415,
-     "seconds": 0.0357
+     "start": 0.1631,
+     "seconds": 0.07
     },
     {
      "phase": "map",
      "task": 8,
      "attempt": 1,
-     "pid": 342,
+     "pid": 1504,
      "status": "done",
-     "start": 0.1314,
-     "seconds": 0.0728
+     "start": 0.1724,
+     "seconds": 0.078
+    },
+    {
+     "phase": "map",
+     "task": 7,
+     "attempt": 1,
+     "pid": 1501,
+     "status": "done",
+     "start": 0.1711,
+     "seconds": 0.096
+    },
+    {
+     "phase": "map",
+     "task": 9,
+     "attempt": 1,
+     "pid": 1502,
+     "status": "done",
+     "start": 0.2332,
+     "seconds": 0.0649
     },
     {
      "phase": "map",
      "task": 12,
      "attempt": 1,
-     "pid": 342,
+     "pid": 1502,
      "status": "done",
-     "start": 0.2042,
-     "seconds": 0.0016
+     "start": 0.2981,
+     "seconds": 0.0121
     },
     {
      "phase": "map",
      "task": 10,
      "attempt": 1,
-     "pid": 340,
+     "pid": 1504,
      "status": "done",
-     "start": 0.158,
-     "seconds": 0.0482
+     "start": 0.2504,
+     "seconds": 0.0614
     },
     {
      "phase": "map",
      "task": 11,
      "attempt": 1,
-     "pid": 341,
+     "pid": 1501,
      "status": "done",
-     "start": 0.1772,
-     "seconds": 0.0362
+     "start": 0.2672,
+     "seconds": 0.0543
+    },
+    {
+     "phase": "reduce",
+     "task": 0,
+     "attempt": 1,
+     "pid": 1501,
+     "status": "error",
+     "start": 0.3216,
+     "seconds": 0.0035
     },
     {
      "phase": "reduce",
      "task": 1,
      "attempt": 1,
-     "pid": 341,
+     "pid": 1502,
      "status": "done",
-     "start": 0.2135,
-     "seconds": 0.001
+     "start": 0.3216,
+     "seconds": 0.0042
     },
     {
      "phase": "reduce",
      "task": 2,
      "attempt": 1,
-     "pid": 342,
+     "pid": 1504,
      "status": "done",
-     "start": 0.2135,
-     "seconds": 0.0014
-    },
-    {
-     "phase": "reduce",
-     "task": 3,
-     "attempt": 1,
-     "pid": 341,
-     "status": "done",
-     "start": 0.2145,
-     "seconds": 0.0009
-    },
-    {
-     "phase": "reduce",
-     "task": 0,
-     "attempt": 1,
-     "pid": 340,
-     "status": "error",
-     "start": 0.2135,
-     "seconds": 0.0027
+     "start": 0.3217,
+     "seconds": 0.0042
     },
     {
      "phase": "reduce",
      "task": 0,
      "attempt": 2,
-     "pid": 340,
+     "pid": 1501,
      "status": "done",
-     "start": 0.2162,
-     "seconds": 0.0008
+     "start": 0.3252,
+     "seconds": 0.0026
+    },
+    {
+     "phase": "reduce",
+     "task": 3,
+     "attempt": 1,
+     "pid": 1502,
+     "status": "done",
+     "start": 0.3259,
+     "seconds": 0.0029
     }
    ]
   },
@@ -4687,7 +4687,7 @@
      1,
      2
     ],
-    "seconds": 0.009691930000000681,
+    "seconds": 0.0278739069999574,
     "map_tasks": 1
    },
    {
@@ -5308,7 +5308,7 @@
      1,
      2
     ],
-    "seconds": 0.009098752000001653,
+    "seconds": 0.029629262999833372,
     "map_tasks": 1
    },
    {
@@ -5929,7 +5929,7 @@
      1,
      2
     ],
-    "seconds": 0.010275320999999948,
+    "seconds": 0.03411451099987062,
     "map_tasks": 1
    }
   ],
@@ -5950,96 +5950,95 @@
  },
  "linux": {
   "master": {
-   "pid": 358,
-   "ppid": 189,
-   "pgid": 358,
+   "pid": 1519,
+   "ppid": 1351,
+   "pgid": 1519,
    "state": "S",
    "state_text": "sleeping",
    "threads": 1,
-   "rss_kb": 18776,
+   "rss_kb": 16376,
    "wchan": "poll_schedule_timeout.constprop.0",
    "fds": {
-    "socket": 4,
+    "terminal": 1,
     "/dev/null": 2,
+    "socket": 3,
     "pipe": 6
    },
    "sockets": [
-    "socket:[341]",
-    "socket:[625]",
-    "socket:[630]",
-    "socket:[634]"
+    "socket:[5431]",
+    "socket:[5436]",
+    "socket:[5440]"
    ]
   },
   "workers": [
    {
-    "pid": 359,
-    "ppid": 358,
-    "pgid": 358,
+    "pid": 1520,
+    "ppid": 1519,
+    "pgid": 1519,
     "state": "S",
     "state_text": "sleeping",
     "threads": 2,
-    "rss_kb": 16344,
+    "rss_kb": 14148,
     "wchan": "hrtimer_nanosleep",
     "fds": {
-     "socket": 3,
+     "terminal": 1,
      "/dev/null": 3,
+     "socket": 2,
      "pipe": 2
     },
     "sockets": [
-     "socket:[341]",
-     "socket:[625]",
-     "socket:[626]"
+     "socket:[5431]",
+     "socket:[5432]"
     ]
    },
    {
-    "pid": 360,
-    "ppid": 358,
-    "pgid": 358,
+    "pid": 1521,
+    "ppid": 1519,
+    "pgid": 1519,
     "state": "S",
     "state_text": "sleeping",
     "threads": 2,
-    "rss_kb": 16284,
+    "rss_kb": 14124,
     "wchan": "unix_stream_read_generic",
     "fds": {
-     "socket": 4,
+     "terminal": 1,
      "/dev/null": 3,
+     "socket": 3,
      "pipe": 4
     },
     "sockets": [
-     "socket:[341]",
-     "socket:[625]",
-     "socket:[630]",
-     "socket:[631]"
+     "socket:[5431]",
+     "socket:[5436]",
+     "socket:[5437]"
     ]
    },
    {
-    "pid": 363,
-    "ppid": 358,
-    "pgid": 358,
+    "pid": 1523,
+    "ppid": 1519,
+    "pgid": 1519,
     "state": "S",
     "state_text": "sleeping",
     "threads": 2,
-    "rss_kb": 15124,
+    "rss_kb": 13552,
     "wchan": "unix_stream_read_generic",
     "fds": {
-     "socket": 5,
+     "terminal": 1,
      "/dev/null": 3,
+     "socket": 4,
      "pipe": 6
     },
     "sockets": [
-     "socket:[341]",
-     "socket:[625]",
-     "socket:[630]",
-     "socket:[634]",
-     "socket:[635]"
+     "socket:[5431]",
+     "socket:[5436]",
+     "socket:[5440]",
+     "socket:[5441]"
     ]
    }
   ],
   "shared_sockets": [
-   "socket:[341]",
-   "socket:[625]",
-   "socket:[630]",
-   "socket:[634]"
+   "socket:[5431]",
+   "socket:[5436]",
+   "socket:[5440]"
   ],
   "exit_code": 130,
   "workers_gone": [
@@ -6051,18 +6050,18 @@
  "scaling": {
   "size_mb": 20,
   "repeat": 3,
-  "sequential_seconds": 0.5890699549999994,
+  "sequential_seconds": 0.723422045999996,
   "distinct_words": 27,
   "runs": [
    {
     "label": "1 worker",
     "workers": 1,
     "combiner": true,
-    "seconds": 2.685576171000001,
+    "seconds": 3.4330784420001237,
     "all_seconds": [
-     2.555227133999999,
-     2.685576171000001,
-     3.038778529000002
+     3.6389463229998,
+     3.4330784420001237,
+     3.1102359250000973
     ],
     "map_tasks": 21,
     "shuffle_records": 540,
@@ -6073,46 +6072,76 @@
     "label": "2 workers",
     "workers": 2,
     "combiner": true,
-    "seconds": 1.542281355,
+    "seconds": 2.1435715029999756,
     "all_seconds": [
-     1.6001811890000006,
-     1.542281355,
-     1.2709432770000006
+     1.9320939690001069,
+     2.1435715029999756,
+     2.3066978439999275
     ],
     "map_tasks": 21,
     "shuffle_records": 540,
     "map_output_records": 2933139,
-    "speedup": 1.741301068247694
+    "speedup": 1.6015693608519495
    },
    {
     "label": "4 workers",
     "workers": 4,
     "combiner": true,
-    "seconds": 1.4204198500000018,
+    "seconds": 1.5912199730000793,
     "all_seconds": [
-     1.407411562,
-     1.6441023520000009,
-     1.4204198500000018
+     1.4362644479999744,
+     1.5912199730000793,
+     1.76458717599985
     ],
     "map_tasks": 21,
     "shuffle_records": 540,
     "map_output_records": 2933139,
-    "speedup": 1.8906918056657667
+    "speedup": 2.1575134175367423
    },
    {
-    "label": "2 workers, no combiner",
-    "workers": 2,
-    "combiner": false,
-    "seconds": 8.676179267999999,
+    "label": "8 workers",
+    "workers": 8,
+    "combiner": true,
+    "seconds": 1.0400486989999536,
     "all_seconds": [
-     9.304228226,
-     8.620082454999995,
-     8.676179267999999
+     1.0777095250000457,
+     1.0318068990000029,
+     1.0400486989999536
+    ],
+    "map_tasks": 21,
+    "shuffle_records": 540,
+    "map_output_records": 2933139,
+    "speedup": 3.3008823964696647
+   },
+   {
+    "label": "12 workers",
+    "workers": 12,
+    "combiner": true,
+    "seconds": 0.9891254410001693,
+    "all_seconds": [
+     0.9874782209999466,
+     0.9891254410001693,
+     1.0210202700000082
+    ],
+    "map_tasks": 21,
+    "shuffle_records": 540,
+    "map_output_records": 2933139,
+    "speedup": 3.4708221017232295
+   },
+   {
+    "label": "12 workers, no combiner",
+    "workers": 12,
+    "combiner": false,
+    "seconds": 8.551628936999805,
+    "all_seconds": [
+     8.756908451000072,
+     8.551628936999805,
+     7.876236147999862
     ],
     "map_tasks": 21,
     "shuffle_records": 2933139,
     "map_output_records": 2933139,
-    "speedup": 0.30953442616211296
+    "speedup": 0.4014531579061429
    }
   ]
  }
