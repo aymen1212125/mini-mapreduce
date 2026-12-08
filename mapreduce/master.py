@@ -23,7 +23,7 @@ class JobFailed(RuntimeError):
 class JobResult:
     output_files: list
     counters: dict
-    history: list = field(default_factory=list)  # one entry per task attempt
+    history: list = field(default_factory=list)  # one entry per task attempt (with start time)
     seconds: float = 0.0
 
     def items(self):
@@ -74,6 +74,7 @@ class _Pool:
         self.workers = []
         self.history = []
         self.counters = Counter()
+        self.t0 = time.monotonic()  # origin of the "start" times in history
 
     def start(self):
         while len(self.workers) < self.size:
@@ -93,6 +94,7 @@ class _Pool:
         entry = {"phase": worker.task.phase, "task": worker.task.task_id,
                  "attempt": worker.attempt, "pid": worker.process.pid,
                  "status": status,
+                 "start": round(worker.started - self.t0, 4),
                  "seconds": round(time.monotonic() - worker.started, 4)}
         self.history.append(entry)
         self.log("{phase} task {task} attempt {attempt} on pid {pid}: "

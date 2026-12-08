@@ -34,6 +34,22 @@ cat out/part-*.jsonl
 
 The output directory must be empty or not exist (`rm -rf out` before a new run).
 
+## Results interface
+
+`web/index.html` is a page that shows what the framework really did: one line traced
+through the pipeline, the master and worker processes seen through `/proc`, the shuffle
+files, a replayable timeline of crash, hang and error recovery, scaling measurements,
+K-means iterations and the test results. Nothing in it is simulated. All the numbers come
+from `scripts/collect_results.py`, which runs the real framework and records the output.
+
+```bash
+python3 scripts/collect_results.py          # about 1 minute, rewrites web/results.js
+python3 -m http.server -d web               # then open http://localhost:8000
+```
+
+The committed results were recorded on the machine named at the top of the page. Run the
+first command on your own computer to see your own CPU. Use `--quick` for a fast, smaller run.
+
 ## All commands, in order
 
 ```bash
